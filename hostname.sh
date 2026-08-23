@@ -1,7 +1,4 @@
-
-#!/bin/bash
-
 hostnamectl
-hostname ctl set hostname rvs
+hostnamectl set-hostname rvs
 exec bash
-hostname ctl
+
