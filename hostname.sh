@@ -1,3 +1,3 @@
 hostname ctl
-hostname ctl set hostname rvs
+sudo hostname ctl set hostname rvs
 exec bash
